@@ -3,7 +3,7 @@
 > **The Voice-First AI Operating System for macOS, Windows & Linux.**  
 > Engineered & Created by **Ashish Kumar Mahto (Ashish AKM)**.
 
-🌐 **Official Live Site**: [https://jarvis-spark.vercel.app](https://jarvis-spark.vercel.app)
+🌐 **Official Live Site**: [https://jarvisaispark.com](https://jarvisaispark.com/)
 
 ---
 
@@ -17,11 +17,11 @@
 
 * **Creator & Core Architect**: [Ashish Kumar Mahto (Ashish AKM)](https://github.com/Ashish-Akm)
 * **GitHub Profile**: [@Ashish-Akm](https://github.com/Ashish-Akm)
-* **Official Deployment**: [https://jarvis-spark.vercel.app](https://jarvis-spark.vercel.app)
+* **Official Deployment**: [https://jarvisaispark.com](https://jarvisaispark.com/)
 
 ---
 
 ## 📜 License & Attribution
 
 Copyright © 2026 **Ashish Kumar Mahto (Ashish AKM)**. All rights reserved.  
-Official Product: [Jarvis AI Spark](https://jarvis-spark.vercel.app)
+Official Product: [Jarvis AI Spark](https://jarvisaispark.com/)
